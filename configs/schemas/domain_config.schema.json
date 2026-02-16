@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/domain-config.schema.json",
+  "title": "Domain Configuration Schema",
+  "description": "Configuration schema for domain-specific embeddings and content analysis",
+  "type": "object",
+  "required": ["domain", "entities"],
+  "properties": {
+    "domain": {
+      "type": "object",
+      "required": ["name", "display_name", "version"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Machine-readable domain identifier (e.g., 'addiction_treatment')"
+        },
+        "display_name": {
+          "type": "string",
+          "description": "Human-readable domain name (e.g., 'Addiction Treatment & Recovery')"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "description": "Semantic version of this configuration"
+        }
+      }
+    },
+    "entities": {
+      "type": "object",
+      "description": "Entity taxonomy organized by category",
+      "patternProperties": {
+        ".*": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "topics": {
+      "type": "object",
+      "description": "Topic taxonomy organized by theme",
+      "patternProperties": {
+        ".*": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "description": "Common questions this domain should answer",
+      "items": {
+        "type": "string"
+      }
+    },
+    "citation_patterns": {
+      "type": "object",
+      "description": "Patterns that indicate citation-worthy content",
+      "patternProperties": {
+        ".*": {
+          "type": "object",
+          "required": ["patterns", "weight", "reason"],
+          "properties": {
+            "patterns": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "weight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "matching": {
+      "type": "object",
+      "description": "Configuration for profile matching",
+      "properties": {
+        "profile_fields": {
+          "type": "object",
+          "patternProperties": {
+            ".*": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["name", "type", "weight", "matching_type"],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string",
+                    "enum": ["integer", "text", "enum", "array", "boolean"]
+                  },
+                  "weight": {
+                    "type": "number"
+                  },
+                  "matching_type": {
+                    "type": "string",
+                    "enum": ["exact_bonus", "adjacent_bonus", "exact_or_flexible", "overlap_count", "proximity"]
+                  },
+                  "values": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "gpt_prompts": {
+      "type": "object",
+      "description": "GPT prompt templates",
+      "properties": {
+        "system_prompt": {
+          "type": "string"
+        },
+        "analysis_instructions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "description": "Quality thresholds for content evaluation",
+      "properties": {
+        "publish_ready_threshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "min_word_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "entity_coverage_threshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "completeness_threshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

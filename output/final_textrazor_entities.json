@@ -1,0 +1,370 @@
+[
+  {
+    "entityId": "Modular building",
+    "matchedText": "Modular Building",
+    "relevanceScore": 0.9637,
+    "confidenceScore": 5.319,
+    "wikiLink": "http://en.wikipedia.org/wiki/Modular_building",
+    "wikidataId": "Q1424667",
+    "freebaseTypes": [
+      "/business/consumer_product",
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Modular construction",
+    "matchedText": "Modular Construction",
+    "relevanceScore": 0.8195,
+    "confidenceScore": 3.378,
+    "wikiLink": "http://en.wikipedia.org/wiki/Modular_construction",
+    "wikidataId": "Q1555183",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Prefabricated building",
+    "matchedText": "prefabricated buildings",
+    "relevanceScore": 0.7197,
+    "confidenceScore": 3.83,
+    "wikiLink": "http://en.wikipedia.org/wiki/Prefabricated_building",
+    "wikidataId": "Q951781",
+    "freebaseTypes": [
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Prefabrication",
+    "matchedText": "Prefabricated Construction",
+    "relevanceScore": 0.6982,
+    "confidenceScore": 1.135,
+    "wikiLink": "http://en.wikipedia.org/wiki/Prefabrication",
+    "wikidataId": "Q2086008",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Heating, ventilation, and air conditioning",
+    "matchedText": "HVAC",
+    "relevanceScore": 0.4814,
+    "confidenceScore": 9.895,
+    "wikiLink": "http://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning",
+    "wikidataId": "Q1798773",
+    "freebaseTypes": [
+      "/organization/contact_category",
+      "/business/industry",
+      "/organization/organization_sector",
+      "/business/consumer_product"
+    ]
+  },
+  {
+    "entityId": "Building insulation",
+    "matchedText": "insulation",
+    "relevanceScore": 0.4743,
+    "confidenceScore": 2.509,
+    "wikiLink": "http://en.wikipedia.org/wiki/Building_insulation",
+    "wikidataId": "Q2740343",
+    "freebaseTypes": [
+      "/business/industry",
+      "/business/consumer_product",
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "Logistics",
+    "matchedText": "logistics",
+    "relevanceScore": 0.4708,
+    "confidenceScore": 5.269,
+    "wikiLink": "http://en.wikipedia.org/wiki/Logistics",
+    "wikidataId": "Q177777",
+    "freebaseTypes": [
+      "/business/industry",
+      "/organization/organization_sector",
+      "/education/field_of_study",
+      "/computer/software_genre",
+      "/projects/project_focus"
+    ]
+  },
+  {
+    "entityId": "Wall",
+    "matchedText": "wall",
+    "relevanceScore": 0.4314,
+    "confidenceScore": 2.524,
+    "wikiLink": "http://en.wikipedia.org/wiki/Wall",
+    "wikidataId": "Q42948",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Framing (construction)",
+    "matchedText": "framing",
+    "relevanceScore": 0.4272,
+    "confidenceScore": 1.045,
+    "wikiLink": "http://en.wikipedia.org/wiki/Framing_(construction)",
+    "wikidataId": "Q2131593",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Lighting",
+    "matchedText": "lighting",
+    "relevanceScore": 0.411,
+    "confidenceScore": 2.027,
+    "wikiLink": "http://en.wikipedia.org/wiki/Lighting",
+    "wikidataId": "Q210064",
+    "freebaseTypes": [
+      "/people/profession",
+      "/business/industry",
+      "/exhibitions/exhibition_subject",
+      "/book/book_subject",
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "Roof",
+    "matchedText": "roof",
+    "relevanceScore": 0.3978,
+    "confidenceScore": 2.892,
+    "wikiLink": "http://en.wikipedia.org/wiki/Roof",
+    "wikidataId": "Q83180",
+    "freebaseTypes": [
+      "/organization/organization_sector",
+      "/book/book_subject"
+    ]
+  },
+  {
+    "entityId": "Construction",
+    "matchedText": "construction",
+    "relevanceScore": 0.3947,
+    "confidenceScore": 3.894,
+    "wikiLink": "http://en.wikipedia.org/wiki/Construction",
+    "wikidataId": "Q3875186",
+    "freebaseTypes": [
+      "/visual_art/art_subject",
+      "/organization/organization_type",
+      "/people/professional_field",
+      "/book/book_subject",
+      "/education/field_of_study"
+    ]
+  },
+  {
+    "entityId": "Building",
+    "matchedText": "building",
+    "relevanceScore": 0.3912,
+    "confidenceScore": 1.435,
+    "wikiLink": "http://en.wikipedia.org/wiki/Building",
+    "wikidataId": "Q41176",
+    "freebaseTypes": [
+      "/fictional_universe/type_of_fictional_setting",
+      "/organization/organization_sector",
+      "/protected_sites/site_listing_category",
+      "/location/location"
+    ]
+  },
+  {
+    "entityId": "Transport",
+    "matchedText": "transportation",
+    "relevanceScore": 0.3748,
+    "confidenceScore": 5.485,
+    "wikiLink": "http://en.wikipedia.org/wiki/Transport",
+    "wikidataId": "Q7590",
+    "freebaseTypes": [
+      "/organization/organization_type",
+      "/book/book_subject",
+      "/internet/website_category",
+      "/business/industry",
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "United States Department of Housing and Urban Development",
+    "matchedText": "U.S. Department of Housing and Urban Development",
+    "relevanceScore": 0.3745,
+    "confidenceScore": 9.342,
+    "wikiLink": "http://en.wikipedia.org/wiki/United_States_Department_of_Housing_and_Urban_Development",
+    "wikidataId": "Q811595",
+    "freebaseTypes": [
+      "/award/award_presenting_organization",
+      "/organization/organization",
+      "/business/employer",
+      "/dataworld/information_source",
+      "/government/governmental_body"
+    ]
+  },
+  {
+    "entityId": "Switch",
+    "matchedText": "switch",
+    "relevanceScore": 0.3584,
+    "confidenceScore": 2.437,
+    "wikiLink": "http://en.wikipedia.org/wiki/Switch",
+    "wikidataId": "Q5320",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Drywall",
+    "matchedText": "drywall",
+    "relevanceScore": 0.3395,
+    "confidenceScore": 8.465,
+    "wikiLink": "http://en.wikipedia.org/wiki/Drywall",
+    "wikidataId": "Q372852",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Floor",
+    "matchedText": "floor",
+    "relevanceScore": 0.3289,
+    "confidenceScore": 1.592,
+    "wikiLink": "http://en.wikipedia.org/wiki/Floor",
+    "wikidataId": "Q217164",
+    "freebaseTypes": [
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "Emergency management",
+    "matchedText": "disaster relief",
+    "relevanceScore": 0.3266,
+    "confidenceScore": 1.922,
+    "wikiLink": "http://en.wikipedia.org/wiki/Emergency_management",
+    "wikidataId": "Q1460420",
+    "freebaseTypes": [
+      "/organization/organization_sector",
+      "/business/industry",
+      "/book/book_subject"
+    ]
+  },
+  {
+    "entityId": "Factory",
+    "matchedText": "factory",
+    "relevanceScore": 0.3219,
+    "confidenceScore": 4.971,
+    "wikiLink": "http://en.wikipedia.org/wiki/Factory",
+    "wikidataId": "Q83405",
+    "freebaseTypes": [
+      "/fictional_universe/type_of_fictional_setting",
+      "/architecture/building_function"
+    ]
+  },
+  {
+    "entityId": "Education",
+    "matchedText": "education",
+    "relevanceScore": 0.3205,
+    "confidenceScore": 1.364,
+    "wikiLink": "http://en.wikipedia.org/wiki/Education",
+    "wikidataId": "Q8434",
+    "freebaseTypes": [
+      "/business/customer",
+      "/film/film_genre",
+      "/games/game_genre",
+      "/tv/tv_genre",
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "Assembly line",
+    "matchedText": "assembly-line",
+    "relevanceScore": 0.3148,
+    "confidenceScore": 2.012,
+    "wikiLink": "http://en.wikipedia.org/wiki/Assembly_line",
+    "wikidataId": "Q455037",
+    "freebaseTypes": [
+      "/business/job_title",
+      "/law/invention"
+    ]
+  },
+  {
+    "entityId": "Plumbing fixture",
+    "matchedText": "plumbing fixtures",
+    "relevanceScore": 0.3063,
+    "confidenceScore": 2.208,
+    "wikiLink": "http://en.wikipedia.org/wiki/Plumbing_fixture",
+    "wikidataId": "Q2024731",
+    "freebaseTypes": [
+      "/organization/contact_category",
+      "/organization/organization_type"
+    ]
+  },
+  {
+    "entityId": "Health",
+    "matchedText": "health",
+    "relevanceScore": 0.3004,
+    "confidenceScore": 2.191,
+    "wikiLink": "http://en.wikipedia.org/wiki/Health",
+    "wikidataId": "Q12147",
+    "freebaseTypes": [
+      "/media_common/quotation_subject",
+      "/business/industry",
+      "/organization/organization_sector",
+      "/media_common/literary_genre",
+      "/internet/website_category"
+    ]
+  },
+  {
+    "entityId": "Duct (flow)",
+    "matchedText": "ductwork",
+    "relevanceScore": 0.2979,
+    "confidenceScore": 2.804,
+    "wikiLink": "http://en.wikipedia.org/wiki/Duct_(flow)",
+    "wikidataId": "Q1453244",
+    "freebaseTypes": [
+      "/organization/contact_category"
+    ]
+  },
+  {
+    "entityId": "Ready-to-assemble furniture",
+    "matchedText": "Flat pack",
+    "relevanceScore": 0.297,
+    "confidenceScore": 1.706,
+    "wikiLink": "http://en.wikipedia.org/wiki/Ready-to-assemble_furniture",
+    "wikidataId": "Q1092595",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Building code",
+    "matchedText": "building codes",
+    "relevanceScore": 0.2968,
+    "confidenceScore": 3.794,
+    "wikiLink": "http://en.wikipedia.org/wiki/Building_code",
+    "wikidataId": "Q2333573",
+    "freebaseTypes": [
+      "/people/profession"
+    ]
+  },
+  {
+    "entityId": "Plumbing",
+    "matchedText": "plumbing",
+    "relevanceScore": 0.2928,
+    "confidenceScore": 5.415,
+    "wikiLink": "http://en.wikipedia.org/wiki/Plumbing",
+    "wikidataId": "Q3241671",
+    "freebaseTypes": [
+      "/organization/organization_sector",
+      "/book/book_subject",
+      "/organization/contact_category",
+      "/business/industry",
+      "/organization/organization_type"
+    ]
+  },
+  {
+    "entityId": "Electricity",
+    "matchedText": "electrical systems",
+    "relevanceScore": 0.2858,
+    "confidenceScore": 1.059,
+    "wikiLink": "http://en.wikipedia.org/wiki/Electricity",
+    "wikidataId": "Q12725",
+    "freebaseTypes": [
+      "/education/field_of_study",
+      "/automotive/fuel",
+      "/award/award_discipline",
+      "/book/book_subject",
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Space",
+    "matchedText": "space",
+    "relevanceScore": 0.2833,
+    "confidenceScore": 0.9571,
+    "wikiLink": "http://en.wikipedia.org/wiki/Space",
+    "wikidataId": "Q107",
+    "freebaseTypes": [
+      "/book/book_subject",
+      "/media_common/quotation_subject"
+    ]
+  }
+]

@@ -1,0 +1,388 @@
+[
+  {
+    "entityId": "Modular building",
+    "matchedText": "Modular",
+    "relevanceScore": 0.9757,
+    "confidenceScore": 1.093,
+    "wikiLink": "http://en.wikipedia.org/wiki/Modular_building",
+    "wikidataId": "Q1424667",
+    "freebaseTypes": [
+      "/business/consumer_product",
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Green building",
+    "matchedText": "sustainable building",
+    "relevanceScore": 0.892,
+    "confidenceScore": 2.923,
+    "wikiLink": "http://en.wikipedia.org/wiki/Green_building",
+    "wikidataId": "Q242606",
+    "freebaseTypes": [
+      "/business/industry",
+      "/organization/organization_sector",
+      "/internet/website_category"
+    ]
+  },
+  {
+    "entityId": "Building information modeling",
+    "matchedText": "Building Information Modeling",
+    "relevanceScore": 0.7678,
+    "confidenceScore": 6.253,
+    "wikiLink": "http://en.wikipedia.org/wiki/Building_information_modeling",
+    "wikidataId": "Q842017",
+    "freebaseTypes": [
+      "/computer/software_genre",
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Prefabrication",
+    "matchedText": "prefabricated",
+    "relevanceScore": 0.7445,
+    "confidenceScore": 3.564,
+    "wikiLink": "http://en.wikipedia.org/wiki/Prefabrication",
+    "wikidataId": "Q2086008",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "LEED",
+    "matchedText": "LEED",
+    "relevanceScore": 0.7246,
+    "confidenceScore": 9.064,
+    "wikiLink": "http://en.wikipedia.org/wiki/LEED",
+    "wikidataId": "Q1521623",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Prefabricated building",
+    "matchedText": "prefabricated structures",
+    "relevanceScore": 0.6881,
+    "confidenceScore": 1.423,
+    "wikiLink": "http://en.wikipedia.org/wiki/Prefabricated_building",
+    "wikidataId": "Q951781",
+    "freebaseTypes": [
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Efficient energy use",
+    "matchedText": "energy efficiency",
+    "relevanceScore": 0.6203,
+    "confidenceScore": 12.02,
+    "wikiLink": "http://en.wikipedia.org/wiki/Efficient_energy_use",
+    "wikidataId": "Q924713",
+    "freebaseTypes": [
+      "/organization/organization_sector",
+      "/organization/organization_type"
+    ]
+  },
+  {
+    "entityId": "Construction",
+    "matchedText": "construction",
+    "relevanceScore": 0.6015,
+    "confidenceScore": 4.549,
+    "wikiLink": "http://en.wikipedia.org/wiki/Construction",
+    "wikidataId": "Q3875186",
+    "freebaseTypes": [
+      "/visual_art/art_subject",
+      "/organization/organization_type",
+      "/people/professional_field",
+      "/book/book_subject",
+      "/education/field_of_study",
+      "/fashion/garment",
+      "/internet/website_category",
+      "/organization/contact_category",
+      "/visual_art/visual_art_medium",
+      "/people/profession",
+      "/organization/organization_sector",
+      "/government/government_service",
+      "/business/industry",
+      "/fictional_universe/fictional_organization_type"
+    ]
+  },
+  {
+    "entityId": "Data center",
+    "matchedText": "data centers",
+    "relevanceScore": 0.5838,
+    "confidenceScore": 1.77,
+    "wikiLink": "http://en.wikipedia.org/wiki/Data_center",
+    "wikidataId": "Q671224",
+    "freebaseTypes": [
+      "/organization/organization_sector",
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Structural insulated panel",
+    "matchedText": "structural insulated panels",
+    "relevanceScore": 0.5349,
+    "confidenceScore": 2.595,
+    "wikiLink": "http://en.wikipedia.org/wiki/Structural_insulated_panel",
+    "wikidataId": "Q811195",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Modern methods of construction",
+    "matchedText": "Design for Manufacture and Assembly (DfMA)",
+    "relevanceScore": 0.5311,
+    "confidenceScore": 1.833,
+    "wikiLink": "http://en.wikipedia.org/wiki/Modern_methods_of_construction",
+    "wikidataId": "Q125768116",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Concrete",
+    "matchedText": "concrete",
+    "relevanceScore": 0.5065,
+    "confidenceScore": 9.081,
+    "wikiLink": "http://en.wikipedia.org/wiki/Concrete",
+    "wikidataId": "Q22657",
+    "freebaseTypes": [
+      "/aviation/airport_runway_surface",
+      "/business/product_category",
+      "/interests/collection_category",
+      "/visual_art/visual_art_medium",
+      "/book/book_subject",
+      "/business/industry",
+      "/architecture/lighthouse_construction_material",
+      "/engineering/material",
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "Transport",
+    "matchedText": "transportation",
+    "relevanceScore": 0.4863,
+    "confidenceScore": 6.223,
+    "wikiLink": "http://en.wikipedia.org/wiki/Transport",
+    "wikidataId": "Q7590",
+    "freebaseTypes": [
+      "/organization/organization_type",
+      "/book/book_subject",
+      "/internet/website_category",
+      "/business/industry",
+      "/organization/organization_sector",
+      "/business/competitive_space",
+      "/film/film_job",
+      "/education/field_of_study",
+      "/conferences/conference_subject",
+      "/protected_sites/site_listing_category"
+    ]
+  },
+  {
+    "entityId": "Assembly line",
+    "matchedText": "assembly-line",
+    "relevanceScore": 0.4426,
+    "confidenceScore": 2.162,
+    "wikiLink": "http://en.wikipedia.org/wiki/Assembly_line",
+    "wikidataId": "Q455037",
+    "freebaseTypes": [
+      "/business/job_title",
+      "/law/invention"
+    ]
+  },
+  {
+    "entityId": "Manufacturing",
+    "matchedText": "manufacturing",
+    "relevanceScore": 0.4422,
+    "confidenceScore": 4.113,
+    "wikiLink": "http://en.wikipedia.org/wiki/Manufacturing",
+    "wikidataId": "Q187939",
+    "freebaseTypes": [
+      "/fashion/garment",
+      "/organization/organization_sector",
+      "/organization/organization_type",
+      "/book/book_subject",
+      "/business/industry"
+    ]
+  },
+  {
+    "entityId": "Computer-aided design",
+    "matchedText": "CAD",
+    "relevanceScore": 0.423,
+    "confidenceScore": 2.514,
+    "wikiLink": "http://en.wikipedia.org/wiki/Computer-aided_design",
+    "wikidataId": "Q184793",
+    "freebaseTypes": [
+      "/computer/file_format_genre",
+      "/computer/software_genre"
+    ]
+  },
+  {
+    "entityId": "Steel",
+    "matchedText": "steel",
+    "relevanceScore": 0.4191,
+    "confidenceScore": 13.47,
+    "wikiLink": "http://en.wikipedia.org/wiki/Steel",
+    "wikidataId": "Q11427",
+    "freebaseTypes": [
+      "/book/book_subject",
+      "/architecture/lighthouse_construction_material",
+      "/business/industry",
+      "/boats/hull_material",
+      "/engineering/material",
+      "/visual_art/visual_art_medium"
+    ]
+  },
+  {
+    "entityId": "Waste",
+    "matchedText": "waste",
+    "relevanceScore": 0.4175,
+    "confidenceScore": 1.103,
+    "wikiLink": "http://en.wikipedia.org/wiki/Waste",
+    "wikidataId": "Q45701",
+    "freebaseTypes": [
+      "/organization/organization_type",
+      "/law/legal_subject",
+      "/media_common/quotation_subject"
+    ]
+  },
+  {
+    "entityId": "Sustainability",
+    "matchedText": "sustainability",
+    "relevanceScore": 0.4075,
+    "confidenceScore": 11.49,
+    "wikiLink": "http://en.wikipedia.org/wiki/Sustainability",
+    "wikidataId": "Q219416",
+    "freebaseTypes": [
+      "/media_common/media_genre",
+      "/tv/tv_subject",
+      "/organization/organization_sector",
+      "/media_common/literary_genre",
+      "/business/industry",
+      "/media_common/quotation_subject"
+    ]
+  },
+  {
+    "entityId": "Zoning",
+    "matchedText": "zoning laws",
+    "relevanceScore": 0.4035,
+    "confidenceScore": 1.446,
+    "wikiLink": "http://en.wikipedia.org/wiki/Zoning",
+    "wikidataId": "Q702232",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Greenhouse gas emissions",
+    "matchedText": "carbon emissions",
+    "relevanceScore": 0.4032,
+    "confidenceScore": 8.574,
+    "wikiLink": "http://en.wikipedia.org/wiki/Greenhouse_gas_emissions",
+    "wikidataId": "Q106358009",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Structural steel",
+    "matchedText": "structural steel",
+    "relevanceScore": 0.3711,
+    "confidenceScore": 2.101,
+    "wikiLink": "http://en.wikipedia.org/wiki/Structural_steel",
+    "wikidataId": "Q725158",
+    "freebaseTypes": [
+      "/visual_art/visual_art_medium"
+    ]
+  },
+  {
+    "entityId": "Relocatable building",
+    "matchedText": "relocatable buildings",
+    "relevanceScore": 0.3672,
+    "confidenceScore": 1.123,
+    "wikiLink": "http://en.wikipedia.org/wiki/Relocatable_building",
+    "wikidataId": "Q7311460",
+    "freebaseTypes": []
+  },
+  {
+    "entityId": "Health care",
+    "matchedText": "healthcare",
+    "relevanceScore": 0.3628,
+    "confidenceScore": 4.523,
+    "wikiLink": "http://en.wikipedia.org/wiki/Health_care",
+    "wikidataId": "Q31207",
+    "freebaseTypes": [
+      "/business/consumer_product",
+      "/organization/organization_type",
+      "/book/book_subject",
+      "/people/professional_field",
+      "/education/field_of_study",
+      "/exhibitions/exhibition_subject",
+      "/government/government_service",
+      "/food/tea_type",
+      "/internet/blogger",
+      "/education/department",
+      "/business/industry",
+      "/organization/organization_sector"
+    ]
+  },
+  {
+    "entityId": "Occupational Safety and Health Administration",
+    "matchedText": "OSHA",
+    "relevanceScore": 0.3247,
+    "confidenceScore": 7.735,
+    "wikiLink": "http://en.wikipedia.org/wiki/Occupational_Safety_and_Health_Administration",
+    "wikidataId": "Q746186",
+    "freebaseTypes": [
+      "/organization/organization",
+      "/government/government_agency"
+    ]
+  },
+  {
+    "entityId": "Emergency management",
+    "matchedText": "disaster relief",
+    "relevanceScore": 0.3221,
+    "confidenceScore": 2.035,
+    "wikiLink": "http://en.wikipedia.org/wiki/Emergency_management",
+    "wikidataId": "Q1460420",
+    "freebaseTypes": [
+      "/organization/organization_sector",
+      "/business/industry",
+      "/book/book_subject"
+    ]
+  },
+  {
+    "entityId": "Factory",
+    "matchedText": "factory",
+    "relevanceScore": 0.3212,
+    "confidenceScore": 6.481,
+    "wikiLink": "http://en.wikipedia.org/wiki/Factory",
+    "wikidataId": "Q83405",
+    "freebaseTypes": [
+      "/fictional_universe/type_of_fictional_setting",
+      "/architecture/building_function"
+    ]
+  },
+  {
+    "entityId": "International Code Council",
+    "matchedText": "International Code Council",
+    "relevanceScore": 0.3094,
+    "confidenceScore": 2.648,
+    "wikiLink": "http://en.wikipedia.org/wiki/International_Code_Council",
+    "wikidataId": "Q115095345",
+    "freebaseTypes": [
+      "/business/employer",
+      "/organization/organization"
+    ]
+  },
+  {
+    "entityId": "Building code",
+    "matchedText": "building codes",
+    "relevanceScore": 0.3092,
+    "confidenceScore": 3.585,
+    "wikiLink": "http://en.wikipedia.org/wiki/Building_code",
+    "wikidataId": "Q2333573",
+    "freebaseTypes": [
+      "/people/profession"
+    ]
+  },
+  {
+    "entityId": "Perception",
+    "matchedText": "perception",
+    "relevanceScore": 0.2957,
+    "confidenceScore": 2.289,
+    "wikiLink": "http://en.wikipedia.org/wiki/Perception",
+    "wikidataId": "Q160402",
+    "freebaseTypes": [
+      "/media_common/quotation_subject"
+    ]
+  }
+]

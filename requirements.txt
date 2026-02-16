@@ -1,0 +1,22 @@
+# Python Dependencies for Embeddings & Fanout Tool
+
+# OpenAI API client
+openai>=1.6.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# Data analysis (for clustering, etc.)
+scikit-learn>=1.3.0
+
+# YAML configuration parsing
+pyyaml>=6.0.0
+
+# Streamlit for web UI
+streamlit>=1.28.0
+
+# Optional: For loading .env files
+python-dotenv>=1.0.0
+
+# Optional: For CSV processing
+pandas>=2.0.0

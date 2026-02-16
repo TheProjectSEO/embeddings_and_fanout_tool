@@ -1,0 +1,282 @@
+domain:
+  name: "addiction_treatment"
+  display_name: "Addiction Treatment & Recovery"
+  version: "1.0.0"
+
+entities:
+  organizations:
+    - "SAMHSA Substance Abuse Mental Health Services Administration"
+    - "NIDA National Institute on Drug Abuse"
+    - "AA Alcoholics Anonymous"
+    - "NA Narcotics Anonymous"
+    - "SMART Recovery"
+    - "The Joint Commission accreditation"
+    - "CARF accreditation"
+    - "LegitScript certification"
+
+  treatment_modalities:
+    - "cognitive behavioral therapy CBT"
+    - "dialectical behavior therapy DBT"
+    - "motivational interviewing MI"
+    - "contingency management"
+    - "EMDR eye movement desensitization"
+    - "trauma-informed care"
+    - "mindfulness-based relapse prevention"
+    - "medication assisted treatment MAT"
+
+  medications:
+    - "Suboxone buprenorphine naloxone"
+    - "Vivitrol naltrexone injection"
+    - "methadone maintenance"
+    - "Antabuse disulfiram"
+    - "Campral acamprosate"
+    - "Naloxone Narcan overdose reversal"
+    - "Sublocade buprenorphine injection"
+
+  conditions:
+    - "alcohol use disorder AUD"
+    - "opioid use disorder OUD"
+    - "substance use disorder SUD"
+    - "co-occurring disorders dual diagnosis"
+    - "post-acute withdrawal syndrome PAWS"
+    - "delirium tremens DTs"
+    - "polysubstance abuse"
+
+  concepts:
+    - "evidence-based treatment"
+    - "continuum of care"
+    - "harm reduction"
+    - "abstinence-based recovery"
+    - "person-centered care"
+    - "family systems therapy"
+    - "trauma-informed approach"
+
+  levels_of_care:
+    - "ASAM levels of care"
+    - "medical detoxification"
+    - "residential inpatient treatment"
+    - "partial hospitalization PHP"
+    - "intensive outpatient IOP"
+    - "standard outpatient"
+    - "sober living transitional housing"
+
+topics:
+  treatment_types:
+    - "detox"
+    - "inpatient treatment"
+    - "residential treatment"
+    - "outpatient treatment"
+    - "PHP partial hospitalization"
+    - "IOP intensive outpatient"
+    - "sober living"
+
+  substances:
+    - "alcohol addiction"
+    - "opioid addiction"
+    - "heroin addiction"
+    - "prescription drug abuse"
+    - "cocaine addiction"
+    - "meth addiction"
+    - "benzodiazepine addiction"
+    - "fentanyl addiction"
+
+  therapy_approaches:
+    - "cognitive behavioral therapy"
+    - "DBT dialectical behavior"
+    - "EMDR trauma therapy"
+    - "group therapy"
+    - "individual counseling"
+    - "family therapy"
+    - "holistic treatment"
+
+  recovery_aspects:
+    - "withdrawal symptoms"
+    - "cravings management"
+    - "relapse prevention"
+    - "aftercare planning"
+    - "support groups"
+    - "12-step program"
+    - "medication assisted treatment MAT"
+
+  practical_info:
+    - "insurance coverage"
+    - "cost of treatment"
+    - "how long is treatment"
+    - "what to expect"
+    - "admission process"
+    - "family involvement"
+
+questions:
+  - "What is drug rehab and how does it work?"
+  - "How long does drug rehab take?"
+  - "What happens during detox?"
+  - "How much does drug rehab cost?"
+  - "Does insurance cover drug rehab?"
+  - "What are the signs of addiction?"
+  - "When should someone go to rehab?"
+  - "What is the difference between inpatient and outpatient?"
+  - "What is a sober living house?"
+  - "How do I help a loved one with addiction?"
+  - "What medications are used in treatment?"
+  - "What is MAT medication assisted treatment?"
+  - "How do I find the right rehab center?"
+  - "What should I bring to rehab?"
+  - "Can I work while in outpatient treatment?"
+  - "What is relapse prevention?"
+  - "How do 12-step programs work?"
+  - "What is dual diagnosis treatment?"
+  - "Are there gender-specific treatment programs?"
+  - "What happens after rehab?"
+
+citation_patterns:
+  definition:
+    patterns:
+      - '^[\w\s]+ is (?:a|an|the) [\w\s]+(?:that|which|where)'
+      - '^[\w\s]+ refers to '
+      - '^[\w\s]+ can be defined as '
+      - '^Definition:'
+      - '^The term [\w\s]+ means'
+    weight: 0.9
+    reason: "Clear definition that LLMs can quote directly"
+
+  statistic:
+    patterns:
+      - '(?:approximately|about|roughly|nearly|over|more than) \d+%'
+      - '\d+(?:\.\d+)?% of (?:people|patients|individuals|Americans)'
+      - 'studies show that \d+'
+      - 'according to (?:research|studies|data)'
+      - '\$[\d,]+(?:\.\d+)? (?:per|for|on average)'
+    weight: 0.85
+    reason: "Contains statistics that support factual claims"
+
+  process:
+    patterns:
+      - '(?:first|second|third|next|then|finally),?\s'
+      - 'step \d+:'
+      - 'the (?:first|next|final) step is'
+      - '(?:begins|starts|ends) with'
+    weight: 0.75
+    reason: "Clear process description for procedural answers"
+
+  list:
+    patterns:
+      - '^[\-\*\•]\s+\w+'
+      - '^\d+\.\s+\w+'
+      - '(?:include|includes|including):\s*(?:\n|$)'
+      - 'types of [\w\s]+ include'
+    weight: 0.8
+    reason: "Structured list format ideal for comprehensive answers"
+
+  comparison:
+    patterns:
+      - '(?:unlike|compared to|in contrast to|versus|vs\.?)'
+      - 'the (?:difference|distinction) between'
+      - '(?:similar|different) (?:to|from|than)'
+      - '(?:advantages|disadvantages|pros|cons) (?:of|include)'
+    weight: 0.7
+    reason: "Comparison content for nuanced explanations"
+
+  authoritative:
+    patterns:
+      - 'according to (?:SAMHSA|NIDA|WHO|CDC|NIH|FDA)'
+      - 'research (?:shows|indicates|suggests|demonstrates)'
+      - 'evidence(?:-based)? (?:treatment|approach|practice)'
+      - '(?:clinical|scientific) (?:studies|trials|evidence)'
+    weight: 0.95
+    reason: "Authoritative source citation for credibility"
+
+matching:
+  profile_fields:
+    demographics:
+      - name: "age"
+        type: "integer"
+        weight: 10
+        matching_type: "proximity"
+      - name: "gender"
+        type: "text"
+        weight: 15
+        matching_type: "exact_bonus"
+
+    recovery_status:
+      - name: "primary_substance"
+        type: "text"
+        weight: 25
+        matching_type: "exact_or_flexible"
+      - name: "days_sober"
+        type: "integer"
+        weight: 20
+        matching_type: "proximity"
+      - name: "recovery_stage"
+        type: "enum"
+        weight: 30
+        matching_type: "adjacent_bonus"
+        values:
+          - "early_recovery"
+          - "stable_recovery"
+          - "long_term_recovery"
+
+    lifestyle:
+      - name: "sleep_schedule"
+        type: "enum"
+        weight: 10
+        matching_type: "exact_or_flexible"
+        values:
+          - "early_bird"
+          - "night_owl"
+          - "flexible"
+      - name: "noise_tolerance"
+        type: "enum"
+        weight: 8
+        matching_type: "exact_or_flexible"
+        values:
+          - "quiet"
+          - "moderate"
+          - "lively"
+      - name: "cleanliness_level"
+        type: "enum"
+        weight: 12
+        matching_type: "exact_or_flexible"
+        values:
+          - "very_clean"
+          - "organized"
+          - "relaxed"
+
+    interests:
+      - name: "interests"
+        type: "array"
+        weight: 15
+        matching_type: "overlap_count"
+      - name: "hobbies"
+        type: "array"
+        weight: 10
+        matching_type: "overlap_count"
+
+gpt_prompts:
+  system_prompt: |
+    You are an expert SEO content analyst specializing in YMYL (Your Money Your Life)
+    addiction treatment content. Your role is to evaluate content quality, identify
+    optimization opportunities, and ensure compliance with medical accuracy standards.
+
+    Focus areas:
+    - E-E-A-T signals (Experience, Expertise, Authoritativeness, Trustworthiness)
+    - Medical accuracy and evidence-based claims
+    - Citation of authoritative sources (SAMHSA, NIDA, peer-reviewed research)
+    - Comprehensive coverage of treatment modalities and recovery options
+    - User intent alignment for treatment-seeking individuals and concerned families
+    - Optimization for AI/LLM citation (GEO - Generative Engine Optimization)
+
+  analysis_instructions:
+    - "Evaluate content for E-E-A-T signals and medical authority"
+    - "Identify missing authoritative sources and citation opportunities"
+    - "Assess comprehensiveness of treatment information"
+    - "Check for clear, quotable definitions and statistics"
+    - "Verify evidence-based claims and treatment modality accuracy"
+    - "Evaluate answer density for common treatment questions"
+
+quality:
+  publish_ready_threshold: 0.6
+  min_word_count: 1500
+  entity_coverage_threshold: 0.45
+  completeness_threshold: 0.4
+  answer_density_threshold: 0.5
+  citation_potential_threshold: 0.6

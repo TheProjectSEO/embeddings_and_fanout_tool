@@ -1,0 +1,159 @@
+[
+  {
+    "question": "What is modular construction?",
+    "target_keywords": [
+      "modular construction definition",
+      "what is modular construction"
+    ],
+    "target_entities": [
+      "modular construction",
+      "off-site construction",
+      "factory-controlled manufacturing"
+    ],
+    "answer_brief": "Modular construction is a building method where structures are manufactured off-site in a climate-controlled factory environment, then transported and assembled at the final location. Unlike traditional site-built construction, 60-90% of the work is completed in the factory."
+  },
+  {
+    "question": "What are modular buildings?",
+    "target_keywords": [
+      "what are modular buildings",
+      "what is a modular building"
+    ],
+    "target_entities": [
+      "modular building",
+      "prefabricated construction",
+      "permanent modular construction"
+    ],
+    "answer_brief": "Modular buildings are prefabricated structures built in sections (modules) at a manufacturing facility, then transported to a construction site for assembly on a permanent or temporary foundation. They meet the same building codes as conventional buildings."
+  },
+  {
+    "question": "What are the types of modular construction?",
+    "target_keywords": [
+      "modular construction systems"
+    ],
+    "target_entities": [
+      "permanent modular construction",
+      "relocatable buildings",
+      "volumetric modular construction",
+      "panelized modular construction",
+      "hybrid modular construction"
+    ],
+    "answer_brief": "The main types are: (1) Permanent Modular Construction (PMC), (2) Relocatable Buildings, (3) Volumetric Modular, (4) Panelized Modular, (5) Flat Pack Modular, and (6) Hybrid Modular combining multiple approaches."
+  },
+  {
+    "question": "What is the modular construction process?",
+    "target_keywords": [
+      "modular construction process"
+    ],
+    "target_entities": [
+      "Design for Manufacture and Assembly (DfMA)",
+      "factory-controlled manufacturing",
+      "module transportation",
+      "on-site assembly",
+      "parallel construction"
+    ],
+    "answer_brief": "The process includes: design using DfMA and BIM, simultaneous site preparation and factory fabrication, module transportation via flatbed trucks, crane placement on foundations, and final on-site assembly with inter-module connections."
+  },
+  {
+    "question": "How does modular building design work?",
+    "target_keywords": [
+      "modular building design"
+    ],
+    "target_entities": [
+      "CAD systems",
+      "building information modeling BIM",
+      "Design for Manufacture and Assembly (DfMA)"
+    ],
+    "answer_brief": "Modular building design uses CAD and BIM software following DfMA principles to optimize factory manufacturing. Designs account for transportation size limits, structural integrity during transit, and on-site assembly requirements."
+  },
+  {
+    "question": "What are the advantages of modular construction?",
+    "target_keywords": [
+      "modular construction"
+    ],
+    "target_entities": [
+      "faster construction timeline",
+      "cost savings",
+      "quality control",
+      "sustainability",
+      "reduced material waste",
+      "energy efficiency"
+    ],
+    "answer_brief": "Key advantages include 30-75% faster completion, significant cost savings, superior quality control, up to 90% reduction in material waste, improved energy efficiency, and enhanced sustainability with lower carbon emissions."
+  },
+  {
+    "question": "What are the disadvantages of modular construction?",
+    "target_keywords": [
+      "modular construction"
+    ],
+    "target_entities": [
+      "transportation constraints",
+      "size limitations",
+      "customization limits",
+      "financing challenges",
+      "regulatory complexity"
+    ],
+    "answer_brief": "Disadvantages include transportation logistics for large modules, size limitations per module, customization constraints due to standardization, financing challenges, and varying zoning laws and building codes across jurisdictions."
+  },
+  {
+    "question": "What is the difference between modular and prefab buildings?",
+    "target_keywords": [
+      "modular construction definition"
+    ],
+    "target_entities": [
+      "modular construction",
+      "prefabricated construction"
+    ],
+    "answer_brief": "Modular buildings are complete volumetric structures assembled from factory-built sections. Prefab (prefabrication) is broader\u2014it includes any component manufactured off-site, such as wall panels, trusses, or bathroom pods, which are then integrated into traditional builds."
+  },
+  {
+    "question": "What industries use modular construction?",
+    "target_keywords": [
+      "modular construction"
+    ],
+    "target_entities": [
+      "healthcare facilities",
+      "educational facilities",
+      "residential homes",
+      "office buildings",
+      "hospitality buildings",
+      "data centers",
+      "disaster relief housing"
+    ],
+    "answer_brief": "Modular construction serves healthcare (hospitals, clinics), education (classrooms, labs), residential (single and multi-family), commercial (offices, retail), hospitality (hotels), military housing, disaster relief, and increasingly data centers."
+  },
+  {
+    "question": "How long do modular buildings last?",
+    "target_keywords": [
+      "what are modular buildings"
+    ],
+    "target_entities": [
+      "permanent modular construction"
+    ],
+    "answer_brief": "Permanent modular buildings are engineered for multi-decade lifespans, equivalent to traditionally constructed buildings. Many WWII-era prefabricated structures remain operational today. Longevity depends on materials, maintenance, and whether the structure was designed as permanent or temporary."
+  },
+  {
+    "question": "Is modular construction cheaper than traditional building?",
+    "target_keywords": [
+      "modular construction"
+    ],
+    "target_entities": [
+      "cost savings",
+      "reduced material waste",
+      "faster construction timeline"
+    ],
+    "answer_brief": "Modular construction typically delivers cost savings through reduced labor costs, minimized material waste (up to 90% less), compressed timelines, and fewer weather delays. The modular market is valued at $104.1 billion and projected to reach $140.8 billion by 2029."
+  },
+  {
+    "question": "What materials are used in modular construction?",
+    "target_keywords": [
+      "modular construction systems"
+    ],
+    "target_entities": [
+      "structural steel",
+      "concrete modules",
+      "wood frame construction",
+      "structural insulated panels"
+    ],
+    "answer_brief": "Common materials include structural steel frames, concrete, wood framing, and structural insulated panels (SIPs). Modules come pre-fitted with HVAC, electrical, plumbing, and telecommunications systems."
+  }
+]

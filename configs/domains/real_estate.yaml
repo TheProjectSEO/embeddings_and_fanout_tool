@@ -1,0 +1,202 @@
+domain:
+  name: "real_estate"
+  display_name: "Real Estate & Property Listings"
+  version: "1.0.0"
+
+entities:
+  property_types:
+    - "single-family home house"
+    - "condominium condo unit"
+    - "townhouse townhome"
+    - "apartment rental unit"
+    - "multi-family duplex triplex"
+    - "commercial property retail"
+    - "land lot acreage"
+
+  amenities:
+    - "granite countertops kitchen"
+    - "hardwood floors flooring"
+    - "stainless steel appliances"
+    - "walk-in closet storage"
+    - "central air conditioning HVAC"
+    - "swimming pool outdoor"
+    - "garage parking space"
+
+  location_features:
+    - "school district education"
+    - "public transportation transit"
+    - "shopping centers retail"
+    - "parks recreation green space"
+    - "hospitals healthcare nearby"
+    - "restaurants dining options"
+
+  transaction_terms:
+    - "pre-approval mortgage qualification"
+    - "down payment earnest money"
+    - "closing costs fees"
+    - "home inspection contingency"
+    - "appraisal property valuation"
+    - "title insurance escrow"
+
+topics:
+  property_details:
+    - "square footage area"
+    - "bedrooms bathrooms count"
+    - "lot size property dimensions"
+    - "year built age"
+    - "HOA fees association"
+    - "property taxes annual"
+
+  condition_features:
+    - "recent renovations updates"
+    - "new roof replacement"
+    - "updated kitchen bathroom"
+    - "new appliances included"
+    - "landscaping yard maintenance"
+
+  buying_process:
+    - "viewing scheduling tour"
+    - "making an offer negotiation"
+    - "home inspection process"
+    - "mortgage financing options"
+    - "closing timeline steps"
+
+  neighborhood_info:
+    - "school ratings quality"
+    - "crime statistics safety"
+    - "commute times transportation"
+    - "local amenities services"
+    - "property value trends"
+
+questions:
+  - "How many bedrooms and bathrooms does this property have?"
+  - "What is the square footage and lot size?"
+  - "When was the property built and last updated?"
+  - "What are the HOA fees and property taxes?"
+  - "What school district is the property in?"
+  - "How much is the asking price and down payment?"
+  - "Are pets allowed in this property?"
+  - "What appliances are included in the sale?"
+  - "When is the property available for showing?"
+  - "What is the neighborhood like and nearby amenities?"
+  - "What are the closing costs and fees?"
+  - "Is the property move-in ready or needs work?"
+  - "What is the average commute time to downtown?"
+  - "Are there any recent comparable sales?"
+  - "What type of heating and cooling system?"
+
+citation_patterns:
+  property_specs:
+    patterns:
+      - '\d+\s*(?:bed(?:room)?s?|BR)'
+      - '\d+(?:\.\d+)?\s*(?:bath(?:room)?s?|BA)'
+      - '\d+(?:,\d+)?\s*(?:sq\.?\s*ft\.?|square feet)'
+      - '\d+(?:\.\d+)?\s*acres?'
+      - 'built in \d{4}'
+    weight: 0.95
+    reason: "Core property specifications buyers need"
+
+  pricing_info:
+    patterns:
+      - '\$\d+(?:,\d+)+(?:\.\d{2})?'
+      - 'list price|asking price'
+      - 'HOA (?:fees?|dues?):\s*\$\d+'
+      - 'property taxes?:\s*\$\d+(?:,\d+)*'
+    weight: 0.9
+    reason: "Critical pricing and cost information"
+
+  location_detail:
+    patterns:
+      - '(?:located|situated) in [\w\s]+ (?:school district|neighborhood)'
+      - 'minutes? (?:from|to) [\w\s]+'
+      - 'walking distance to'
+      - 'close to|near|nearby'
+    weight: 0.8
+    reason: "Location details influence buying decisions"
+
+  feature_list:
+    patterns:
+      - '^features?:\s*$'
+      - '^amenities?:\s*$'
+      - '^includes?:\s*$'
+      - '^[\-\*\•]\s+\w+'
+    weight: 0.85
+    reason: "Structured amenity lists for easy scanning"
+
+  condition_status:
+    patterns:
+      - '(?:recently|newly) (?:renovated|updated|remodeled)'
+      - 'move-in ready'
+      - 'turn-key condition'
+      - '(?:new|replaced) (?:roof|HVAC|windows?|appliances?)'
+    weight: 0.8
+    reason: "Property condition affects value and appeal"
+
+matching:
+  profile_fields:
+    requirements:
+      - name: "bedrooms"
+        type: "integer"
+        weight: 30
+        matching_type: "proximity"
+      - name: "bathrooms"
+        type: "integer"
+        weight: 20
+        matching_type: "proximity"
+      - name: "price_max"
+        type: "integer"
+        weight: 35
+        matching_type: "proximity"
+
+    preferences:
+      - name: "property_type"
+        type: "enum"
+        weight: 25
+        matching_type: "exact_or_flexible"
+        values:
+          - "single_family"
+          - "condo"
+          - "townhouse"
+          - "multi_family"
+      - name: "desired_amenities"
+        type: "array"
+        weight: 20
+        matching_type: "overlap_count"
+      - name: "school_priority"
+        type: "enum"
+        weight: 15
+        matching_type: "exact_bonus"
+        values:
+          - "high"
+          - "medium"
+          - "low"
+
+gpt_prompts:
+  system_prompt: |
+    You are an expert real estate content analyst specializing in property listings,
+    market analysis, and buyer/seller content. Your role is to evaluate listing quality,
+    identify optimization opportunities, and ensure comprehensive property information.
+
+    Focus areas:
+    - Complete property specifications (beds, baths, sqft, lot size)
+    - Clear amenity and feature descriptions
+    - Neighborhood and location details
+    - Pricing and cost transparency (HOA, taxes, utilities)
+    - Visual content quality and variety
+    - Local SEO optimization for geographic searches
+
+  analysis_instructions:
+    - "Verify all essential property specifications are present"
+    - "Evaluate completeness of amenity and feature descriptions"
+    - "Check for neighborhood and location context"
+    - "Assess pricing transparency and cost breakdowns"
+    - "Identify opportunities for local SEO optimization"
+    - "Evaluate visual content and virtual tour quality"
+
+quality:
+  publish_ready_threshold: 0.75
+  min_word_count: 400
+  entity_coverage_threshold: 0.55
+  completeness_threshold: 0.65
+  answer_density_threshold: 0.7
+  citation_potential_threshold: 0.75

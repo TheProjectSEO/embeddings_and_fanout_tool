@@ -1,0 +1,387 @@
+{
+  "covered": [
+    [
+      "modular construction",
+      "core_concepts",
+      0.448227108711169
+    ],
+    [
+      "modular building",
+      "core_concepts",
+      0.45295307385332717
+    ],
+    [
+      "prefabricated construction",
+      "core_concepts",
+      0.3425622130995675
+    ]
+  ],
+  "weak": [
+    [
+      "off-site construction",
+      "core_concepts",
+      0.3319413066796063
+    ],
+    [
+      "permanent modular construction",
+      "core_concepts",
+      0.3517926952969783
+    ],
+    [
+      "relocatable buildings",
+      "core_concepts",
+      0.37318036022554246
+    ],
+    [
+      "volumetric modular construction",
+      "core_concepts",
+      0.49046187317125506
+    ],
+    [
+      "panelized modular construction",
+      "core_concepts",
+      0.4417289866173449
+    ],
+    [
+      "flat pack modular",
+      "core_concepts",
+      0.36714994691458785
+    ],
+    [
+      "hybrid modular construction",
+      "core_concepts",
+      0.4399927169342547
+    ],
+    [
+      "Design for Manufacture and Assembly (DfMA)",
+      "core_concepts",
+      0.26937095417611895
+    ],
+    [
+      "module transportation",
+      "construction_process",
+      0.2682367238555168
+    ],
+    [
+      "on-site assembly",
+      "construction_process",
+      0.2633213729740086
+    ],
+    [
+      "inter-module connections",
+      "construction_process",
+      0.2545728354385617
+    ],
+    [
+      "building code compliance",
+      "construction_process",
+      0.2752147526733244
+    ],
+    [
+      "concrete modules",
+      "materials_and_systems",
+      0.31332527907716895
+    ],
+    [
+      "wood frame construction",
+      "materials_and_systems",
+      0.2861068104826486
+    ],
+    [
+      "CAD systems",
+      "materials_and_systems",
+      0.32402554056227295
+    ],
+    [
+      "building information modeling BIM",
+      "materials_and_systems",
+      0.4438580242472232
+    ],
+    [
+      "faster construction timeline",
+      "benefits",
+      0.35319233520619947
+    ],
+    [
+      "cost savings",
+      "benefits",
+      0.26900234761398684
+    ],
+    [
+      "reduced material waste",
+      "benefits",
+      0.25859735578193993
+    ],
+    [
+      "office buildings",
+      "applications",
+      0.3024275241940397
+    ],
+    [
+      "hospitality buildings",
+      "applications",
+      0.2761490573146804
+    ],
+    [
+      "retail buildings",
+      "applications",
+      0.2654795878154258
+    ],
+    [
+      "Modular Building Institute",
+      "industry_organizations",
+      0.41407683101493753
+    ],
+    [
+      "HUD standards",
+      "industry_organizations",
+      0.2510225250508071
+    ],
+    [
+      "LEED certification",
+      "industry_organizations",
+      0.27669274581017334
+    ],
+    [
+      "6.64% of new construction starts",
+      "statistics_and_data",
+      0.2705082349819791
+    ],
+    [
+      "30% to 75% faster than traditional",
+      "statistics_and_data",
+      0.2914795878760556
+    ]
+  ],
+  "missing": [
+    [
+      "factory-controlled manufacturing",
+      "construction_process",
+      0.175142891876295
+    ],
+    [
+      "climate-controlled factory",
+      "construction_process",
+      0.22515938150461676
+    ],
+    [
+      "assembly-line production",
+      "construction_process",
+      0.17093756498599993
+    ],
+    [
+      "off-site fabrication",
+      "construction_process",
+      0.2424785870926582
+    ],
+    [
+      "permanent foundation",
+      "construction_process",
+      0.15801603762724895
+    ],
+    [
+      "crane installation",
+      "construction_process",
+      0.22907228364406823
+    ],
+    [
+      "parallel construction",
+      "construction_process",
+      0.22046346028838754
+    ],
+    [
+      "site preparation",
+      "construction_process",
+      0.2244756045785259
+    ],
+    [
+      "structural steel",
+      "materials_and_systems",
+      0.16855908768000646
+    ],
+    [
+      "structural insulated panels",
+      "materials_and_systems",
+      0.19877097316235268
+    ],
+    [
+      "HVAC systems",
+      "materials_and_systems",
+      0.19161307241090894
+    ],
+    [
+      "electrical systems",
+      "materials_and_systems",
+      0.15231593826734605
+    ],
+    [
+      "plumbing systems",
+      "materials_and_systems",
+      0.18174308381504248
+    ],
+    [
+      "telecommunications",
+      "materials_and_systems",
+      0.15820189063734336
+    ],
+    [
+      "quality control",
+      "benefits",
+      0.12613395228759366
+    ],
+    [
+      "energy efficiency",
+      "benefits",
+      0.2026605066362229
+    ],
+    [
+      "sustainability",
+      "benefits",
+      0.1593221007690698
+    ],
+    [
+      "weather independence",
+      "benefits",
+      0.1255978438009906
+    ],
+    [
+      "improved safety",
+      "benefits",
+      0.24568053840287424
+    ],
+    [
+      "reduced carbon emissions",
+      "benefits",
+      0.14173943648220794
+    ],
+    [
+      "predictability",
+      "benefits",
+      0.1299312446365188
+    ],
+    [
+      "thermal performance",
+      "benefits",
+      0.15898431175493907
+    ],
+    [
+      "transportation constraints",
+      "drawbacks",
+      0.20620184652767676
+    ],
+    [
+      "size limitations",
+      "drawbacks",
+      0.17925659171521188
+    ],
+    [
+      "customization limits",
+      "drawbacks",
+      0.22011194632049427
+    ],
+    [
+      "financing challenges",
+      "drawbacks",
+      0.17221895440266868
+    ],
+    [
+      "regulatory complexity",
+      "drawbacks",
+      0.14376136367584194
+    ],
+    [
+      "market perception",
+      "drawbacks",
+      0.15976675869896625
+    ],
+    [
+      "zoning laws",
+      "drawbacks",
+      0.15501105627250478
+    ],
+    [
+      "residential homes",
+      "applications",
+      0.20297631390200044
+    ],
+    [
+      "healthcare facilities",
+      "applications",
+      0.1757137454510498
+    ],
+    [
+      "educational facilities",
+      "applications",
+      0.22421215228050095
+    ],
+    [
+      "disaster relief housing",
+      "applications",
+      0.1858701806605171
+    ],
+    [
+      "military housing",
+      "applications",
+      0.19502038353324375
+    ],
+    [
+      "data centers",
+      "applications",
+      0.22585468633919634
+    ],
+    [
+      "multi-family housing",
+      "applications",
+      0.23479863443084398
+    ],
+    [
+      "International Code Council",
+      "industry_organizations",
+      0.13804982741870397
+    ],
+    [
+      "OSHA safety standards",
+      "industry_organizations",
+      0.15549075030020013
+    ],
+    [
+      "NAHB",
+      "industry_organizations",
+      0.12485568218194744
+    ],
+    [
+      "$104.1 billion market size",
+      "statistics_and_data",
+      0.131598450865858
+    ],
+    [
+      "$140.8 billion projected by 2029",
+      "statistics_and_data",
+      0.14129097379973357
+    ],
+    [
+      "50% time reduction",
+      "statistics_and_data",
+      0.24274513917708285
+    ],
+    [
+      "90% material waste reduction",
+      "statistics_and_data",
+      0.23423397706118188
+    ],
+    [
+      "60-90% work completed in factory",
+      "statistics_and_data",
+      0.2376647609005008
+    ]
+  ],
+  "keyword_gaps": [
+    "what is modular construction",
+    "what are modular buildings",
+    "modular building design",
+    "modular construction systems",
+    "what is a modular building",
+    "modular construction definition",
+    "modular construction process"
+  ]
+}

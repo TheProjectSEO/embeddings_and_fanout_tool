@@ -1,0 +1,572 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#webpage",
+      "url": "https://www.mobilemodular.com/blog/guide-to-modular-buildings",
+      "name": "What Are Modular Buildings? The Complete Guide to Modular Construction",
+      "description": "Learn what modular buildings are, how modular construction works, types of systems, the building process, costs, and benefits. Explore modular solutions from Mobile Modular.",
+      "isPartOf": {
+        "@id": "https://www.mobilemodular.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#primaryimage"
+      },
+      "breadcrumb": {
+        "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "datePublished": "2025-01-15",
+      "dateModified": "2026-02-16"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mobilemodular.com/#website",
+      "url": "https://www.mobilemodular.com/",
+      "name": "Mobile Modular",
+      "description": "Mobile Modular provides modular building solutions including offices, classrooms, healthcare facilities, and portable storage nationwide.",
+      "publisher": {
+        "@id": "https://www.mobilemodular.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.mobilemodular.com/#organization",
+      "name": "Mobile Modular",
+      "url": "https://www.mobilemodular.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.mobilemodular.com/images/mobile-modular-logo.png",
+        "width": 300,
+        "height": 60
+      },
+      "foundingDate": "1979",
+      "founder": {
+        "@type": "Person",
+        "name": "Bob McGrath"
+      },
+      "parentOrganization": {
+        "@type": "Corporation",
+        "@id": "https://www.mobilemodular.com/#mcgrath-rentcorp",
+        "name": "McGrath RentCorp",
+        "url": "https://www.mgrc.com/",
+        "tickerSymbol": "MGRC",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/McGrath_RentCorp",
+          "https://www.linkedin.com/company/mcgrath-rentcorp"
+        ]
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "knowsAbout": [
+        "Modular construction",
+        "Prefabricated buildings",
+        "Off-site construction",
+        "Relocatable buildings",
+        "Portable classrooms",
+        "Modular offices"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/mobile-modular/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.mobilemodular.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.mobilemodular.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guide to Modular Buildings"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#article",
+      "headline": "What Are Modular Buildings? The Complete Guide to Modular Construction",
+      "description": "Comprehensive guide to modular buildings covering the modular construction definition, types of modular construction systems, the construction process from design to assembly, modular building design principles, benefits, challenges, and industry applications.",
+      "isPartOf": {
+        "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#webpage"
+      },
+      "image": {
+        "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#primaryimage"
+      },
+      "author": {
+        "@id": "https://www.mobilemodular.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.mobilemodular.com/#organization"
+      },
+      "datePublished": "2025-01-15",
+      "dateModified": "2026-02-16",
+      "inLanguage": "en-US",
+      "wordCount": 3800,
+      "keywords": "modular construction, what is modular construction, what are modular buildings, modular building design, modular construction systems, what is a modular building, modular construction definition, modular construction process",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Modular building",
+          "@id": "https://www.wikidata.org/wiki/Q1424667",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Modular_building",
+            "https://www.wikidata.org/wiki/Q1424667"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Modular construction",
+          "@id": "https://www.wikidata.org/wiki/Q1555183",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Modular_construction",
+            "https://www.wikidata.org/wiki/Q1555183"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Prefabricated building",
+          "@id": "https://www.wikidata.org/wiki/Q951781",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Prefabricated_building",
+            "https://www.wikidata.org/wiki/Q951781"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Prefabrication",
+          "@id": "https://www.wikidata.org/wiki/Q2086008",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Prefabrication",
+            "https://www.wikidata.org/wiki/Q2086008"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Heating, ventilation, and air conditioning",
+          "@id": "https://www.wikidata.org/wiki/Q1798773",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning",
+            "https://www.wikidata.org/wiki/Q1798773"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Building insulation",
+          "@id": "https://www.wikidata.org/wiki/Q2740343",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Building_insulation",
+            "https://www.wikidata.org/wiki/Q2740343"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Logistics",
+          "@id": "https://www.wikidata.org/wiki/Q177777",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Logistics",
+            "https://www.wikidata.org/wiki/Q177777"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Wall",
+          "@id": "https://www.wikidata.org/wiki/Q42948",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Wall",
+            "https://www.wikidata.org/wiki/Q42948"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Framing (construction)",
+          "@id": "https://www.wikidata.org/wiki/Q2131593",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Framing_(construction)",
+            "https://www.wikidata.org/wiki/Q2131593"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Lighting",
+          "@id": "https://www.wikidata.org/wiki/Q210064",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Lighting",
+            "https://www.wikidata.org/wiki/Q210064"
+          ]
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "Modular building",
+          "@id": "https://www.wikidata.org/wiki/Q1424667",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Modular_building",
+            "https://www.wikidata.org/wiki/Q1424667"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Modular construction",
+          "@id": "https://www.wikidata.org/wiki/Q1555183",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Modular_construction",
+            "https://www.wikidata.org/wiki/Q1555183"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Prefabricated building",
+          "@id": "https://www.wikidata.org/wiki/Q951781",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Prefabricated_building",
+            "https://www.wikidata.org/wiki/Q951781"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Prefabrication",
+          "@id": "https://www.wikidata.org/wiki/Q2086008",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Prefabrication",
+            "https://www.wikidata.org/wiki/Q2086008"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Heating, ventilation, and air conditioning",
+          "@id": "https://www.wikidata.org/wiki/Q1798773",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning",
+            "https://www.wikidata.org/wiki/Q1798773"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Building insulation",
+          "@id": "https://www.wikidata.org/wiki/Q2740343",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Building_insulation",
+            "https://www.wikidata.org/wiki/Q2740343"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Logistics",
+          "@id": "https://www.wikidata.org/wiki/Q177777",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Logistics",
+            "https://www.wikidata.org/wiki/Q177777"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Wall",
+          "@id": "https://www.wikidata.org/wiki/Q42948",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Wall",
+            "https://www.wikidata.org/wiki/Q42948"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Framing (construction)",
+          "@id": "https://www.wikidata.org/wiki/Q2131593",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Framing_(construction)",
+            "https://www.wikidata.org/wiki/Q2131593"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Lighting",
+          "@id": "https://www.wikidata.org/wiki/Q210064",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Lighting",
+            "https://www.wikidata.org/wiki/Q210064"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Roof",
+          "@id": "https://www.wikidata.org/wiki/Q83180",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Roof",
+            "https://www.wikidata.org/wiki/Q83180"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Construction",
+          "@id": "https://www.wikidata.org/wiki/Q3875186",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Construction",
+            "https://www.wikidata.org/wiki/Q3875186"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Building",
+          "@id": "https://www.wikidata.org/wiki/Q41176",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Building",
+            "https://www.wikidata.org/wiki/Q41176"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Transport",
+          "@id": "https://www.wikidata.org/wiki/Q7590",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Transport",
+            "https://www.wikidata.org/wiki/Q7590"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "United States Department of Housing and Urban Development",
+          "@id": "https://www.wikidata.org/wiki/Q811595",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/United_States_Department_of_Housing_and_Urban_Development",
+            "https://www.wikidata.org/wiki/Q811595"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Switch",
+          "@id": "https://www.wikidata.org/wiki/Q5320",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Switch",
+            "https://www.wikidata.org/wiki/Q5320"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Drywall",
+          "@id": "https://www.wikidata.org/wiki/Q372852",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Drywall",
+            "https://www.wikidata.org/wiki/Q372852"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Floor",
+          "@id": "https://www.wikidata.org/wiki/Q217164",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Floor",
+            "https://www.wikidata.org/wiki/Q217164"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Emergency management",
+          "@id": "https://www.wikidata.org/wiki/Q1460420",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Emergency_management",
+            "https://www.wikidata.org/wiki/Q1460420"
+          ]
+        },
+        {
+          "@type": "Thing",
+          "name": "Factory",
+          "@id": "https://www.wikidata.org/wiki/Q83405",
+          "sameAs": [
+            "http://en.wikipedia.org/wiki/Factory",
+            "https://www.wikidata.org/wiki/Q83405"
+          ]
+        }
+      ],
+      "citation": [
+        {
+          "@type": "Organization",
+          "name": "Modular Building Institute",
+          "url": "https://www.modular.org/",
+          "sameAs": "https://en.wikipedia.org/wiki/Modular_Building_Institute"
+        },
+        {
+          "@type": "Report",
+          "name": "Global Modular Construction Market Report",
+          "publisher": {
+            "@type": "Organization",
+            "name": "MarketsandMarkets"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#primaryimage",
+      "url": "https://www.mobilemodular.com/images/blog/guide-to-modular-buildings-hero.jpg",
+      "width": 1200,
+      "height": 630,
+      "caption": "Modular building modules being manufactured in a climate-controlled factory and assembled on-site with crane placement"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is modular construction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modular construction is a building method where structures are manufactured off-site in a climate-controlled factory, then transported and assembled at the final location. Between 60% and 90% of the work is completed in the factory, and the finished building meets the same codes as conventional construction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are modular buildings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modular buildings are prefabricated structures built in sections—called modules—at a manufacturing facility. Modules are transported to the construction site and assembled on a permanent or temporary foundation. They meet the same building codes as traditionally constructed buildings and serve applications from offices and classrooms to hospitals and data centers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the types of modular construction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The main types are: Permanent Modular Construction (PMC) for indefinite-use buildings, relocatable buildings for flexible reuse, volumetric modular construction with fully finished 3D modules, panelized construction using flat panels assembled on-site, flat pack modular for lower transportation costs, and hybrid modular combining multiple approaches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the modular construction process?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The process includes five phases: design using BIM and DfMA principles, parallel site preparation and factory manufacturing, module transportation via flatbed trucks, crane-assisted on-site assembly with inter-module connections, and final inspections for building code compliance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does modular building design work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modular building design uses BIM and CAD software following DfMA principles to optimize structures for factory production. Designs account for transportation size limits, structural integrity during crane lifting and transit, and efficient on-site assembly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the advantages of modular construction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Key advantages include 30% to 75% faster project completion, significant cost savings through reduced labor and material waste (up to 90% less waste), superior quality control in factory environments, improved energy efficiency and sustainability, enhanced safety, and the predictability of factory-based production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the disadvantages of modular construction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Challenges include transportation logistics for oversized modules, some design limitations due to standardization, financing complexity with lenders unfamiliar with modular construction, varying zoning laws and building codes across jurisdictions, and lingering market perception issues."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between modular and prefab buildings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modular construction produces complete three-dimensional building sections assembled on-site. Prefabrication is a broader term encompassing any component manufactured off-site—including wall panels, trusses, and bathroom pods—that may be integrated into traditional construction. All modular buildings are prefabricated, but not all prefabrication is modular."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What industries use modular construction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modular construction serves healthcare (hospitals, clinics), education (classrooms, labs), residential (single-family and multi-family), commercial (offices, retail), hospitality (hotels), military housing, disaster relief, industrial facilities, and increasingly data centers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do modular buildings last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Permanent modular buildings are engineered for multi-decade lifespans equivalent to traditionally constructed buildings. Many World War II-era prefabricated structures remain operational today. Longevity depends on materials, maintenance, and design intent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is modular construction more cost-effective than traditional building?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modular construction typically delivers cost savings through reduced labor costs, minimized material waste, compressed timelines, fewer weather delays, and more predictable budgeting. The degree of savings depends on project size, location, and complexity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What materials are used in modular construction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common materials include structural steel frames, concrete, wood framing, and Structural Insulated Panels (SIPs). Modules are pre-fitted with HVAC, electrical, plumbing, and telecommunications systems during factory production."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#webpage"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#defined-modular-construction",
+      "name": "Modular Construction",
+      "description": "A process in which a building is constructed off-site, under controlled plant conditions, using the same materials and designing to the same codes and standards as conventionally built facilities — but in roughly half the time.",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Modular_building",
+        "https://www.wikidata.org/wiki/Q1781867"
+      ],
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "Construction Methods"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#defined-modular-building",
+      "name": "Modular Building",
+      "description": "A prefabricated structure built in sections (modules) at a manufacturing facility, transported to a construction site, and assembled on a permanent or temporary foundation. Meets the same building codes as conventional construction.",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Modular_building",
+        "https://www.wikidata.org/wiki/Q1424667"
+      ],
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "Building Types"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.mobilemodular.com/blog/guide-to-modular-buildings#defined-dfma",
+      "name": "Design for Manufacture and Assembly (DfMA)",
+      "description": "A design methodology that optimizes building designs specifically for factory production and efficient on-site assembly, accounting for transportation limits, structural integrity during transit, and inter-module connection requirements.",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Design_for_manufacturability",
+        "https://www.wikidata.org/wiki/Q1200844"
+      ],
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "Design Methodologies"
+      }
+    }
+  ]
+}

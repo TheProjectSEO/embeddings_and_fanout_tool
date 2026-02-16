@@ -1,0 +1,202 @@
+domain:
+  name: "ecommerce"
+  display_name: "E-Commerce Product Content"
+  version: "1.0.0"
+
+entities:
+  brands:
+    - "Nike athletic footwear"
+    - "Adidas sports apparel"
+    - "Apple electronics"
+    - "Samsung technology"
+    - "Sony consumer electronics"
+    - "Canon cameras imaging"
+    - "Patagonia outdoor gear"
+    - "Levi's denim jeans"
+
+  categories:
+    - "electronics consumer technology"
+    - "clothing fashion apparel"
+    - "home goods furniture"
+    - "sports fitness equipment"
+    - "beauty cosmetics skincare"
+    - "toys games entertainment"
+
+  features:
+    - "waterproof water-resistant"
+    - "wireless Bluetooth connectivity"
+    - "organic natural ingredients"
+    - "eco-friendly sustainable"
+    - "rechargeable battery-powered"
+    - "machine washable easy-care"
+
+  certifications:
+    - "Energy Star certified"
+    - "Fair Trade certified"
+    - "USDA Organic"
+    - "B Corporation certified"
+    - "GOTS organic textile"
+    - "FSC Forest Stewardship"
+
+topics:
+  product_info:
+    - "product specifications"
+    - "dimensions and weight"
+    - "materials and construction"
+    - "color options variations"
+    - "compatibility requirements"
+
+  usage:
+    - "how to use instructions"
+    - "care instructions maintenance"
+    - "assembly setup guide"
+    - "safety warnings precautions"
+
+  purchasing:
+    - "pricing cost information"
+    - "shipping delivery options"
+    - "return policy warranty"
+    - "stock availability inventory"
+    - "payment methods accepted"
+
+  reviews_comparison:
+    - "customer reviews ratings"
+    - "product comparisons alternatives"
+    - "best for use cases"
+    - "pros and cons analysis"
+
+questions:
+  - "What are the product dimensions and weight?"
+  - "Is this product in stock and available?"
+  - "What is the return policy and warranty?"
+  - "How much does shipping cost?"
+  - "What payment methods are accepted?"
+  - "Is this product compatible with my device?"
+  - "What materials is this product made from?"
+  - "How do I care for and maintain this product?"
+  - "What colors and sizes are available?"
+  - "How does this compare to similar products?"
+  - "Is this product eco-friendly or sustainable?"
+  - "What certifications does this product have?"
+  - "How long does shipping take?"
+  - "Can I track my order?"
+  - "What do customer reviews say about this product?"
+
+citation_patterns:
+  specification:
+    patterns:
+      - 'dimensions?: \d+(?:\.\d+)?\s*(?:x|by|×)'
+      - 'weight: \d+(?:\.\d+)?\s*(?:lbs?|kg|ounces?|oz)'
+      - 'capacity: \d+(?:\.\d+)?\s*(?:GB|TB|liters?|gallons?)'
+      - '(?:made|crafted) (?:from|with|of) [\w\s]+'
+    weight: 0.95
+    reason: "Concrete product specifications users need"
+
+  feature_list:
+    patterns:
+      - '^features?:\s*$'
+      - '^includes?:\s*$'
+      - '^[\-\*\•]\s+\w+'
+      - '^\d+\.\s+\w+'
+    weight: 0.85
+    reason: "Structured feature lists for quick scanning"
+
+  comparison:
+    patterns:
+      - '(?:versus|vs\.?|compared to) [\w\s]+'
+      - 'better than|superior to'
+      - 'the (?:difference|distinction) between'
+      - '(?:advantages|benefits) (?:of|over)'
+    weight: 0.75
+    reason: "Comparison content helps purchase decisions"
+
+  pricing:
+    patterns:
+      - '\$\d+(?:\.\d{2})?'
+      - 'price: \$\d+'
+      - '(?:sale|discount|save) \d+%'
+      - 'regular price|MSRP'
+    weight: 0.9
+    reason: "Pricing information is critical for purchasing"
+
+  certification:
+    patterns:
+      - '(?:certified|certification) (?:by|from)'
+      - '(?:Energy Star|Fair Trade|USDA Organic|GOTS)'
+      - 'meets? (?:standards?|requirements?|specifications?)'
+    weight: 0.8
+    reason: "Certifications build trust and credibility"
+
+  customer_proof:
+    patterns:
+      - '\d+(?:\.\d)?\s*(?:stars?|out of 5)'
+      - '\d+(?:,\d+)?\s*(?:reviews?|ratings?|customers?)'
+      - '(?:rated|ranked) #\d+'
+      - 'best seller|top rated'
+    weight: 0.85
+    reason: "Social proof influences purchase decisions"
+
+matching:
+  profile_fields:
+    product_attributes:
+      - name: "category"
+        type: "text"
+        weight: 30
+        matching_type: "exact_bonus"
+      - name: "price_range"
+        type: "enum"
+        weight: 20
+        matching_type: "adjacent_bonus"
+        values:
+          - "budget"
+          - "mid-range"
+          - "premium"
+          - "luxury"
+      - name: "brand"
+        type: "text"
+        weight: 15
+        matching_type: "exact_or_flexible"
+
+    customer_preferences:
+      - name: "sustainability_priority"
+        type: "enum"
+        weight: 10
+        matching_type: "exact_bonus"
+        values:
+          - "high"
+          - "medium"
+          - "low"
+      - name: "preferred_features"
+        type: "array"
+        weight: 25
+        matching_type: "overlap_count"
+
+gpt_prompts:
+  system_prompt: |
+    You are an expert e-commerce content analyst specializing in product descriptions,
+    category pages, and conversion optimization. Your role is to evaluate product content
+    quality, identify SEO opportunities, and ensure comprehensive product information.
+
+    Focus areas:
+    - Complete product specifications and technical details
+    - Clear feature-benefit communication
+    - Trust signals (reviews, certifications, guarantees)
+    - Comparison and alternative product suggestions
+    - Purchase path optimization (CTA clarity, friction reduction)
+    - Rich snippet and structured data opportunities
+
+  analysis_instructions:
+    - "Evaluate completeness of product specifications"
+    - "Identify missing features, dimensions, or technical details"
+    - "Check for trust signals (reviews, certifications, warranties)"
+    - "Assess clarity of purchase information (pricing, shipping, returns)"
+    - "Verify structured data opportunities for rich snippets"
+    - "Evaluate conversion optimization elements"
+
+quality:
+  publish_ready_threshold: 0.7
+  min_word_count: 300
+  entity_coverage_threshold: 0.5
+  completeness_threshold: 0.6
+  answer_density_threshold: 0.65
+  citation_potential_threshold: 0.7

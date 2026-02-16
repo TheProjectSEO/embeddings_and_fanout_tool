@@ -1,0 +1,213 @@
+domain:
+  name: "education"
+  display_name: "Education & Online Learning"
+  version: "1.0.0"
+
+entities:
+  institutions:
+    - "Harvard University Ivy League"
+    - "MIT Massachusetts Institute Technology"
+    - "Stanford University California"
+    - "Coursera online learning platform"
+    - "Udemy course marketplace"
+    - "edX nonprofit education"
+    - "Khan Academy free education"
+
+  subjects:
+    - "computer science programming"
+    - "data science machine learning"
+    - "business administration MBA"
+    - "digital marketing SEO"
+    - "graphic design creative"
+    - "mathematics calculus algebra"
+    - "foreign languages Spanish French"
+
+  credentials:
+    - "bachelor's degree undergraduate"
+    - "master's degree graduate"
+    - "PhD doctorate degree"
+    - "professional certificate certification"
+    - "micro-credential digital badge"
+    - "continuing education units CEU"
+
+  teaching_methods:
+    - "self-paced asynchronous learning"
+    - "live instructor-led synchronous"
+    - "project-based learning hands-on"
+    - "peer-to-peer collaborative"
+    - "video lectures content"
+    - "interactive quizzes assessments"
+
+topics:
+  course_details:
+    - "course duration length"
+    - "skill level beginner intermediate advanced"
+    - "prerequisites requirements"
+    - "learning objectives outcomes"
+    - "course syllabus curriculum"
+    - "instructor qualifications credentials"
+
+  enrollment_info:
+    - "tuition cost pricing"
+    - "financial aid scholarships"
+    - "enrollment deadlines dates"
+    - "class size student-teacher ratio"
+    - "admission requirements"
+
+  learning_experience:
+    - "online remote learning"
+    - "in-person campus classes"
+    - "hybrid blended learning"
+    - "hands-on projects assignments"
+    - "career support job placement"
+
+  outcomes_value:
+    - "graduation rate statistics"
+    - "job placement career outcomes"
+    - "salary potential earnings"
+    - "skills gained competencies"
+    - "industry recognition accreditation"
+
+questions:
+  - "How long does the course or program take?"
+  - "What are the prerequisites and requirements?"
+  - "How much does tuition cost and is financial aid available?"
+  - "What will I learn and what skills will I gain?"
+  - "Is the program accredited and recognized?"
+  - "What are the career outcomes and job placement rates?"
+  - "Is the course self-paced or instructor-led?"
+  - "What is the format - online, in-person, or hybrid?"
+  - "Who are the instructors and what are their credentials?"
+  - "What certificate or degree will I receive?"
+  - "Are there any hands-on projects or real-world applications?"
+  - "What is the refund policy if I need to withdraw?"
+  - "How much time per week do I need to commit?"
+  - "Are there any networking or community features?"
+  - "What do student reviews and ratings say?"
+
+citation_patterns:
+  program_specs:
+    patterns:
+      - '\d+\s*(?:weeks?|months?|years?)\s*(?:long|duration|program)'
+      - '\d+\s*(?:hours?|credits?)\s*(?:per week|total)'
+      - '(?:beginner|intermediate|advanced|expert)\s*level'
+      - 'prerequisites?:\s*'
+    weight: 0.95
+    reason: "Essential program specifications students need"
+
+  credential_info:
+    patterns:
+      - '(?:earn|receive|obtain) (?:a|an) [\w\s]*(?:degree|certificate|certification)'
+      - '(?:accredited|recognized) by [\w\s]+'
+      - '(?:bachelor|master|PhD|doctorate)'
+      - 'professional certificate|micro-credential'
+    weight: 0.9
+    reason: "Credential information validates program value"
+
+  cost_financial:
+    patterns:
+      - '\$\d+(?:,\d+)*(?:\.\d{2})?'
+      - 'tuition (?:costs?|fees?):\s*\$'
+      - 'financial aid|scholarships? available'
+      - '(?:free|no cost|affordable)'
+    weight: 0.85
+    reason: "Pricing transparency is critical for enrollment"
+
+  outcomes_stats:
+    patterns:
+      - '\d+%\s*(?:graduation|completion|job placement|employment) rate'
+      - 'average salary of \$\d+(?:,\d+)*'
+      - '\d+(?:,\d+)?\s*(?:students?|graduates?|alumni)'
+      - 'career (?:outcomes?|advancement|support)'
+    weight: 0.9
+    reason: "Outcome statistics demonstrate program effectiveness"
+
+  instructor_authority:
+    patterns:
+      - '(?:taught|instructed) by [\w\s]+(?:PhD|Professor|Expert)'
+      - '(?:instructor|professor|teacher) (?:with|from|at)'
+      - '\d+\+?\s*years?\s*(?:of )?experience'
+      - 'industry (?:expert|professional|leader)'
+    weight: 0.85
+    reason: "Instructor credentials build trust and credibility"
+
+  learning_format:
+    patterns:
+      - '(?:self-paced|asynchronous|on-demand)'
+      - '(?:live|synchronous|instructor-led|real-time)'
+      - '(?:online|remote|virtual)'
+      - '(?:in-person|on-campus|classroom)'
+      - '(?:hybrid|blended|mixed-mode)'
+    weight: 0.75
+    reason: "Learning format affects student fit and commitment"
+
+matching:
+  profile_fields:
+    learner_profile:
+      - name: "skill_level"
+        type: "enum"
+        weight: 25
+        matching_type: "exact_or_flexible"
+        values:
+          - "beginner"
+          - "intermediate"
+          - "advanced"
+          - "expert"
+      - name: "learning_style"
+        type: "enum"
+        weight: 20
+        matching_type: "exact_bonus"
+        values:
+          - "self_paced"
+          - "instructor_led"
+          - "hybrid"
+      - name: "budget_max"
+        type: "integer"
+        weight: 30
+        matching_type: "proximity"
+
+    goals_interests:
+      - name: "subject_interests"
+        type: "array"
+        weight: 35
+        matching_type: "overlap_count"
+      - name: "career_goal"
+        type: "text"
+        weight: 25
+        matching_type: "exact_or_flexible"
+      - name: "time_commitment_hours_per_week"
+        type: "integer"
+        weight: 15
+        matching_type: "proximity"
+
+gpt_prompts:
+  system_prompt: |
+    You are an expert education content analyst specializing in course descriptions,
+    program pages, and educational content marketing. Your role is to evaluate
+    content quality, identify optimization opportunities, and ensure comprehensive
+    program information for prospective students.
+
+    Focus areas:
+    - Complete program specifications (duration, format, prerequisites)
+    - Clear learning outcomes and skill development
+    - Credential and accreditation transparency
+    - Pricing and financial aid information
+    - Instructor credentials and expertise
+    - Career outcomes and job placement data
+    - Student testimonials and social proof
+
+  analysis_instructions:
+    - "Verify all essential program details are present and clear"
+    - "Evaluate clarity of learning outcomes and skills gained"
+    - "Check for credential and accreditation information"
+    - "Assess pricing transparency and financial aid options"
+    - "Identify instructor credibility and authority signals"
+    - "Review career outcome data and success metrics"
+
+quality:
+  publish_ready_threshold: 0.65
+  min_word_count: 500
+  entity_coverage_threshold: 0.5
+  completeness_threshold: 0.6
+  answer_density_threshold: 0.65
+  citation_potential_threshold: 0.7
